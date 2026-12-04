@@ -56,7 +56,92 @@
         </FrameLayout>
 
         <!-- TODO 1 : ajouter les pistes 2, 3 et 4 sur le modèle de la piste 1 -->
+        <TextView
+            android:id="@+id/tv_nom_piste_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="14sp" />
 
+        <FrameLayout
+            android:id="@+id/fl_piste_2"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_piste">
+
+            <View
+                android:layout_width="6dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="end"
+                android:background="@android:color/darker_gray" />
+
+            <ImageView
+                android:id="@+id/iv_escargot_2"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="center_vertical"
+                android:contentDescription="@string/desc_escargot"
+                android:scaleX="-1"
+                android:src="@drawable/ic_escargot" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tv_nom_piste_3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="14sp" />
+
+        <FrameLayout
+            android:id="@+id/fl_piste_3"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_piste">
+
+            <View
+                android:layout_width="6dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="end"
+                android:background="@android:color/darker_gray" />
+
+            <ImageView
+                android:id="@+id/iv_escargot_3"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="center_vertical"
+                android:contentDescription="@string/desc_escargot"
+                android:scaleX="-1"
+                android:src="@drawable/ic_escargot" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tv_nom_piste_4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="14sp" />
+
+        <FrameLayout
+            android:id="@+id/fl_piste_4"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+
+            android:background="@drawable/bg_piste">
+
+            <View
+                android:layout_width="6dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="end"
+                android:background="@android:color/darker_gray" />
+
+            <ImageView
+                android:id="@+id/iv_escargot_4"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="center_vertical"
+                android:contentDescription="@string/desc_escargot"
+                android:scaleX="-1"
+                android:src="@drawable/ic_escargot" />
+        </FrameLayout>
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

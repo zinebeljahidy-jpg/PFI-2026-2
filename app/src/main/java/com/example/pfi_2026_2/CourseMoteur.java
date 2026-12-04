@@ -18,7 +18,6 @@ public class CourseMoteur {
 
     public interface CourseListener {
         void onProgression(Escargot escargot, int position, long dureeMs);
-
         void onCourseTerminee(List<Escargot> classement);
     }
 
