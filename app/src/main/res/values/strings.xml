@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Course d\'escargots</string>
+    <string name="titre_accueil">Course d\'escargots</string>
+    <string name="instruction_choix">Choisissez votre escargot. Votre choix est définitif pour toute la compétition.</string>
+    <string name="aucun_choix">Aucun escargot choisi</string>
+    <string name="votre_choix">Votre choix : %1$s</string>
+    <string name="commencer">Commencer la compétition</string>
+    <string name="desc_escargot">Escargot</string>
+
+    <string name="titre_course_unique">La course</string>
+    <string name="nom_piste_choix">%1$s (votre choix)</string>
+    <string name="dialog_resultat_titre">Course terminée</string>
+    <string name="ligne_classement">%1$d. %2$s</string>
+    <string name="dialog_resultat_message">%1$s\n\nVotre escargot %2$s termine au rang %3$d.</string>
+    <string name="retour_accueil">Retour à l\'accueil</string>
+</resources>
